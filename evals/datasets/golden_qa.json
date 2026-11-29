@@ -1,0 +1,22 @@
+[
+  {
+    "id": "golden-001",
+    "title": "NullPointerException during OAuth session refresh",
+    "description": "User clicks refresh token with expired header and server returns 500 error instead of 401.",
+    "logs": "2026-11-24 10:14:02 ERROR auth_service - NullPointerException at AuthFilter.java:42 session token is null",
+    "stack_trace": "java.lang.NullPointerException: session token is null\n\tat com.app.auth.AuthFilter.doFilter(AuthFilter.java:42)",
+    "expected_severity": "CRITICAL",
+    "expected_component": "auth_service",
+    "requires_e2e_retest": true
+  },
+  {
+    "id": "golden-002",
+    "title": "Button padding misaligned on Safari mobile",
+    "description": "CSS padding causes checkout button to truncate text slightly on iOS Safari screen widths < 380px.",
+    "logs": "No error logs generated.",
+    "stack_trace": "",
+    "expected_severity": "MINOR",
+    "expected_component": "ui_frontend",
+    "requires_e2e_retest": false
+  }
+]
